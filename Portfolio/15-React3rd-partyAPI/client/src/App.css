@@ -1,0 +1,32 @@
+.movie-poster {
+  height: 360px;
+  object-fit: cover;
+}
+
+.affiliation-box {
+  height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.affiliation-box img {
+  max-height: 220px;
+  max-width: 80%;
+  object-fit: contain;
+}
+
+.affiliation-good {
+  background-color: #0d6efd;
+}
+
+.affiliation-evil {
+  background-color: #dc3545;
+}
+
+.character-img {
+  max-height: 360px;
+  width: 100%;
+  object-fit: contain;
+}

@@ -6,3 +6,10 @@
 **/dist/
 **/package-lock.json
 **/.next/
+
+# Env
+.env
+.env.*
+*.env
+!.env.example
+!**/.env.example
